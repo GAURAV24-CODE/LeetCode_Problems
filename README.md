@@ -14,5 +14,5 @@
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
-| [0217-contains-duplicate](https://github.com/GAURAV24-CODE/LeetCode_Problems/tree/main/0217-contains-duplicate/) | Easy |
+| [0217-contains-duplicate](https://github.com/GAURAV24-CODE/LeetCode_Problems/tree/main/0217-contains-duplicate/) | Easys |
 <!---LeetCode Topics End-->
