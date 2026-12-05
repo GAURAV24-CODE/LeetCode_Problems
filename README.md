@@ -1,6 +1,6 @@
 # LeetCode_Proble
 <!---LeetCode Topics Start-->
-# LeetCode Topics
+# LeetCode Topic
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
